@@ -20,3 +20,13 @@ Try the full interactive SVG cut diagram generator and printable shopping checkl
 
 ## License
 MIT
+
+<!-- wave3-homecutplan-links -->
+## Related Structural & Finish Carpentry Reference Tools
+
+All engineering models below run 100% client-side at [HomeCutPlan](https://homecutplan.com) with free embeddable widgets and zero login:
+
+- **IRC R507.6 Deck Joist Span & L/4 Cantilever Checker**: [Deck Joist Span Calculator](https://homecutplan.com/deck-joist-span-calculator) — covers #2 Southern Pine, Douglas Fir-Larch, Hem-Fir, and SPF across 12"/16"/24" OC and 40/50/60 psf live loads.
+- **3D Spherical Trig Crown Molding Saw Angles**: [Crown Molding Angle Calculator](https://homecutplan.com/crown-molding-angle-calculator) — exact compound miter (`atan(sin(S)/tan(C/2))`) and bevel (`asin(cos(S)*cos(C/2))`) angles for 38°/52°, 45°/45°, and non-square walls.
+- **Euler-Bernoulli Shelf Sag & Parallel Axis Theorem**: [Shelving Span & Sag Calculator](https://homecutplan.com/shelving-span-sag-calculator)
+- **Free Embeddable Carpentry Widgets (23 Calculators)**: [HomeCutPlan Embed Directory](https://homecutplan.com/widgets)
