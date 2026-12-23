@@ -28,3 +28,11 @@ Deterministic edge-to-edge 2D guillotine sheet nesting algorithm with strict int
 ## License
 
 MIT
+
+<!-- wave6-start -->
+### Wave-6 Cabinetry & Blueprint Engineering Tools (HomeCutPlan)
+- **[Cabinet Door Size & 35mm Cup Hinge Calculator](https://homecutplan.com/cabinet-door-size-calculator)** — Face Frame vs. Frameless overlay/inset sizing to 1/32", Shaker stile-and-rail floating panel cut lists, and European cup hinge spacing.
+- **[Drawer Box Size & Slide Clearance Calculator](https://homecutplan.com/drawer-box-size-calculator)** — Side-mount (1" gap) vs. concealed undermount soft-close slides (42mm/38mm clearance & 5/8" max side warning), Butt/Rabbet/Dovetail joinery & 1/4" recessed bottom cut lists.
+- **[25 Pre-Calculated Engineering Blueprint Plans](https://homecutplan.com/plans)** — Ready-to-print CAD SVG plans & lumberyard BOMs for concrete slabs, decks, rafters, shelving spans, and interior trim.
+- **[27 Free Embeddable Workshop Widgets](https://homecutplan.com/widgets)** — Chromeless calculators you can embed on woodworking blogs or shop wikis.
+<!-- wave6-end -->
