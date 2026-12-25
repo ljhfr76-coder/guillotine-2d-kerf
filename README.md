@@ -1,29 +1,35 @@
-# Guillotine 2D Saw-Kerf Cut Optimizer & IRC Project Blueprints
+# guillotine-2d-kerf
 
-Deterministic edge-to-edge 2D guillotine sheet nesting algorithm with strict internal-cut saw-kerf deduction, grain-direction lock, and North American IRC structural span calculation references.
+Zero-dependency TypeScript/ESM 2D Guillotine bin-packing solver built for table saws and track saws: strict edge-to-edge through-cuts, internal-only blade kerf deduction, optional grain-direction lock, and standalone SVG rendering.
 
-**Live Visual Cut Optimizer & Project Blueprints:** [HomeCutPlan Project Blueprints Hub](https://homecutplan.com/plans)
+- **Interactive SVG Sandbox**: https://ljhfr76-coder.github.io/guillotine-2d-kerf/
+- **Full Visual Workshop Tools**: [HomeCutPlan Plywood Optimizer](https://homecutplan.com/plywood-cut-list-optimizer) · [25 Standard Blueprints](https://homecutplan.com/plans) · [Printable SVG Charts](https://homecutplan.com/printables)
 
-## Standard North American DIY Blueprints & Material Lists
+## Quick Start (ESM / jsDelivr)
 
-- [10x10 Concrete Slab (4 inch) Material List](https://homecutplan.com/plans/10x10-concrete-slab-4-inch)
-- [20x20 Two-Car Garage Slab (4 inch) Blueprint](https://homecutplan.com/plans/20x20-two-car-garage-slab-4-inch)
-- [12x16 Attached Deck Joist & Lumber Plan](https://homecutplan.com/plans/12x16-attached-deck-joist-plan)
-- [10x12 Floating Deck Material List](https://homecutplan.com/plans/10x12-floating-deck-material-list)
-- [12-Inch Sonotube 4-Foot Concrete Bags](https://homecutplan.com/plans/12-inch-sonotube-4-feet-concrete-bags)
-- [10x12 Gable Shed Rafter Plan (4/12 Pitch)](https://homecutplan.com/plans/10x12-gable-shed-rafter-4-12-pitch)
-- [36-Inch Plywood Bookshelf Span & Sag Plan](https://homecutplan.com/plans/36-inch-plywood-bookshelf-span-plan)
-- [12x14 Tile Floor Joist Span (IRC L/480)](https://homecutplan.com/plans/12x14-tile-floor-joist-span-l480)
-- [12x15 Vinyl Plank Flooring Cut & Box Plan](https://homecutplan.com/plans/12x15-vinyl-plank-flooring-plan)
-- [10x12 Crown Molding 3D Angle Cut Plan](https://homecutplan.com/plans/10x12-crown-molding-room-cut-plan)
-- [All 25 Standard US Project Blueprints](https://homecutplan.com/plans)
-- [Free Printable Workshop Vector Sheets](https://homecutplan.com/printables)
+```js
+import { optimizeSheetCuts, renderSheetSvg } from "https://cdn.jsdelivr.net/gh/ljhfr76-coder/guillotine-2d-kerf@v1.0.0/dist/index.js";
 
-## Core Interactive Calculators & Embeddable Widgets
+const result = optimizeSheetCuts({
+  sheetWidth: 48,
+  sheetLength: 96,
+  kerf: 0.125,
+  respectGrain: true,
+  parts: [{ label: "Side Panel", width: 23.5, length: 30, qty: 2 }],
+});
+console.log(result.overallUtilizationPct + "%", renderSheetSvg(result.sheets[0]).slice(0, 80));
+```
 
-- [Plywood Cut List Optimizer](https://homecutplan.com/plywood-cut-list-optimizer) | [Linear Lumber Cut Optimizer](https://homecutplan.com/linear-lumber-cut-optimizer)
-- [Deck Joist Span Calculator (IRC R507.6)](https://homecutplan.com/deck-joist-span-calculator) | [Floor Joist Span Calculator (IRC L/480)](https://homecutplan.com/floor-joist-span-calculator)
-- [Free Embeddable Calculator Widgets](https://homecutplan.com/widgets) | [Printable SVG Shop Sheets](https://homecutplan.com/printables)
+## Local Development & Tests
+
+```bash
+npm test
+npm run demo
+```
+
+## Zero-Permission Chrome Extension (Sideload Release)
+
+Download `homecutplan-cws-v1.0.0.zip` from [GitHub Releases](https://github.com/ljhfr76-coder/guillotine-2d-kerf/releases), extract locally, and load unpacked in `chrome://extensions`. Declares `"permissions": []`.
 
 ## License
 
