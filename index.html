@@ -46,7 +46,7 @@
   }
   .crumb strong { color: var(--ink); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; }
   .crumb:hover { color: var(--ink); }
-  .top-meta { display: inline-flex; align-items: center; gap: 8px; }
+  .top-meta { display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap; }
   .chip {
     display: inline-flex; align-items: center; gap: 6px;
     padding: 4px 10px; border-radius: 999px;
@@ -318,7 +318,7 @@
       const vb = document.getElementById("verifyBadge");
       vb.textContent = verified ? "geometry ok" : "violation";
       vb.className = "status-pill " + (verified ? "status-ok" : "status-fail");
-      document.getElementById("svgHost").innerHTML = res.sheets[0] ? renderSheetSvg(res.sheets[0], { scale: 5.5 }) : "";
+      document.getElementById("svgHost").innerHTML = res.sheets[0] ? renderSheetSvg(res.sheets[0], { scale: 7.5 }) : "";
       document.getElementById("jsonOut").textContent = JSON.stringify({
         totalSheets: res.totalSheets,
         overallUtilizationPct: res.overallUtilizationPct,
