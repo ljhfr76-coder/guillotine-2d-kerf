@@ -1,0 +1,54 @@
+{
+  "name": "@ljhfr76-coder/guillotine-2d-kerf",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2D Guillotine bin-packing optimizer with exact internal saw-kerf deduction and wood grain-direction lock for plywood and sheet goods.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "guillotine-cut": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://homecutplan.com/plywood-cut-list-optimizer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ljhfr76-coder/guillotine-2d-kerf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ljhfr76-coder/guillotine-2d-kerf/issues"
+  },
+  "keywords": [
+    "guillotine",
+    "2d-bin-packing",
+    "cut-list",
+    "plywood",
+    "kerf",
+    "woodworking",
+    "sheet-nesting",
+    "table-saw",
+    "track-saw"
+  ],
+  "author": "HomeCutPlan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/guillotine.test.mjs",
+    "demo": "node dist/cli.js --demo"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
